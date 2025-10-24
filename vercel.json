@@ -1,0 +1,18 @@
+{
+  "env": {
+    "NEXT_PUBLIC_CDP_PROJECT_ID": "35eaa74f-a451-4e38-b989-8cebb4ce47a4",
+    "CDP_PROJECT_ID": "35eaa74f-a451-4e38-b989-8cebb4ce47a4",
+    "CDP_API_KEY_NAME": "ao9oJoYhwUTUXCBgrgzbynNB309dYs04",
+    "CDP_API_KEY_PRIVATE_KEY": "xi5Q5eFkdPiFS+MLDiF6/MCoACsKe9/K96l+iAAXwg3cmXlDnNKV58TBMj/dXEmOd0e4YW2FnFy10TjhaFn+DQ==",
+    "NEXT_PUBLIC_ONCHAINKIT_API_KEY": "ao9oJoYhwUTUXCBgrgzbynNB309dYs04"
+  },
+  "build": {
+    "env": {
+      "NEXT_PUBLIC_CDP_PROJECT_ID": "35eaa74f-a451-4e38-b989-8cebb4ce47a4",
+      "CDP_PROJECT_ID": "35eaa74f-a451-4e38-b989-8cebb4ce47a4",
+      "CDP_API_KEY_NAME": "ao9oJoYhwUTUXCBgrgzbynNB309dYs04",
+      "CDP_API_KEY_PRIVATE_KEY": "xi5Q5eFkdPiFS+MLDiF6/MCoACsKe9/K96l+iAAXwg3cmXlDnNKV58TBMj/dXEmOd0e4YW2FnFy10TjhaFn+DQ==",
+      "NEXT_PUBLIC_ONCHAINKIT_API_KEY": "ao9oJoYhwUTUXCBgrgzbynNB309dYs04"
+    }
+  }
+}
